@@ -2,7 +2,7 @@
 
 A desktop application built in **C** using the **Win32 API** to manage hospital emergency room patients through a **Singly Linked List** data structure with real-time visual representation.
 
-![Application Screenshot](screenshot.png)
+![Application Screenshot](screen.png)
 
 ## ✨ Key Features
 * **Priority-Based Queue Management:** Automatically organizes patients by urgency level (`1 = Critical`, `2 = Urgent`, `3 = Standard`).
